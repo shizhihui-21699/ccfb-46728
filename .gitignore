@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 本项目运行产物
+frontend/dist/
+backend/data/
+*.pyc
+.DS_Store
+.pytest_cache/
